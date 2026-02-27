@@ -1,6 +1,7 @@
 ```mermaid
 flowchart LR
-  user[Users and Admin] -->|SSH 22 / HTTP 80| pip
+  user[Users] -->| HTTP 80| pip
+  Admin[Users] -->|SSH 22 | pip
 
   subgraph AZ[Azure]
     subgraph RG[Resource Group]
